@@ -1,0 +1,5 @@
+// Code signing: the team ID is developer-specific and lives in
+// Signing.local.xcconfig, which stays out of git (excluded locally via
+// .git/info/exclude, see CONTRIBUTING.md). Create it locally with:
+//   DEVELOPMENT_TEAM = <your team id>
+#include? "Signing.local.xcconfig"

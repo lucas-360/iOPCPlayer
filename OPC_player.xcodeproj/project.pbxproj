@@ -1,0 +1,552 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		15C3D324A83AEDAB147E3B1E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6DF226CF2EF3474F0038A97F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6DF226D62EF3474F0038A97F;
+			remoteInfo = OPC_player;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1A3A2ABD4CBB535093D4FFF5 /* OPC_playerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OPC_playerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6DF226D72EF3474F0038A97F /* iOPCPlayer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iOPCPlayer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7A51C0F1A1B2C3D4E5F60001 /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		64C75E6521847EBA6A251B24 /* OPC_playerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = OPC_playerTests;
+			sourceTree = "<group>";
+		};
+		6DF226D92EF3474F0038A97F /* OPC_player */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = OPC_player;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6DF226D42EF3474F0038A97F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF385270175D53E4BD4C3347 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6DF226CE2EF3474F0038A97F = {
+			isa = PBXGroup;
+			children = (
+				7A51C0F1A1B2C3D4E5F60001 /* Signing.xcconfig */,
+				6DF226D92EF3474F0038A97F /* OPC_player */,
+				64C75E6521847EBA6A251B24 /* OPC_playerTests */,
+				6DF226D82EF3474F0038A97F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6DF226D82EF3474F0038A97F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6DF226D72EF3474F0038A97F /* iOPCPlayer.app */,
+				1A3A2ABD4CBB535093D4FFF5 /* OPC_playerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6DF226D62EF3474F0038A97F /* OPC_player */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6DF226E22EF347500038A97F /* Build configuration list for PBXNativeTarget "OPC_player" */;
+			buildPhases = (
+				6DF226D32EF3474F0038A97F /* Sources */,
+				6DF226D42EF3474F0038A97F /* Frameworks */,
+				6DF226D52EF3474F0038A97F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				6DF226D92EF3474F0038A97F /* OPC_player */,
+			);
+			name = OPC_player;
+			packageProductDependencies = (
+			);
+			productName = OPC_player;
+			productReference = 6DF226D72EF3474F0038A97F /* iOPCPlayer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FB62472C5890EB39F2F70DA0 /* OPC_playerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F3DC8690690D46992CB32E91 /* Build configuration list for PBXNativeTarget "OPC_playerTests" */;
+			buildPhases = (
+				29270C4C961024D07EE33858 /* Sources */,
+				DF385270175D53E4BD4C3347 /* Frameworks */,
+				93E77E5E419C2DCBFAB26F4E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				903501F9F57BB8A456575F76 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				64C75E6521847EBA6A251B24 /* OPC_playerTests */,
+			);
+			name = OPC_playerTests;
+			packageProductDependencies = (
+			);
+			productName = OPC_playerTests;
+			productReference = 1A3A2ABD4CBB535093D4FFF5 /* OPC_playerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6DF226CF2EF3474F0038A97F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					6DF226D62EF3474F0038A97F = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					FB62472C5890EB39F2F70DA0 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 6DF226D62EF3474F0038A97F;
+					};
+				};
+			};
+			buildConfigurationList = 6DF226D22EF3474F0038A97F /* Build configuration list for PBXProject "OPC_player" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				de,
+			);
+			mainGroup = 6DF226CE2EF3474F0038A97F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6DF226D82EF3474F0038A97F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6DF226D62EF3474F0038A97F /* OPC_player */,
+				FB62472C5890EB39F2F70DA0 /* OPC_playerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6DF226D52EF3474F0038A97F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		93E77E5E419C2DCBFAB26F4E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		29270C4C961024D07EE33858 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6DF226D32EF3474F0038A97F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		903501F9F57BB8A456575F76 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6DF226D62EF3474F0038A97F /* OPC_player */;
+			targetProxy = 15C3D324A83AEDAB147E3B1E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		29C212566C2A948301864E42 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 15;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSPrincipalClass = OPC_playerTests.TestBundleGuard;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 2.0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.LucasAapps.iOPCPlayerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iOPCPlayer.app/Contents/MacOS/iOPCPlayer";
+			};
+			name = Debug;
+		};
+		2DC8E1E69A5E7ADF6FBBABAC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 15;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSPrincipalClass = OPC_playerTests.TestBundleGuard;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 2.0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.LucasAapps.iOPCPlayerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iOPCPlayer.app/Contents/MacOS/iOPCPlayer";
+			};
+			name = Release;
+		};
+		6DF226E02EF347500038A97F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7A51C0F1A1B2C3D4E5F60001 /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++26";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"USE_OPEN62541=1",
+					"OPCUA_CLIENT_ENABLED=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6DF226E12EF347500038A97F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7A51C0F1A1B2C3D4E5F60001 /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++26";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		6DF226E32EF347500038A97F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "$(SRCROOT)/OPC_player.entitlements.debug";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 15;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/OPC_player/Core/CPP/include",
+					"$(SRCROOT)/Dependencies/open62541/build",
+					"$(SRCROOT)/Dependencies/open62541/include",
+					"/opt/homebrew/opt/mbedtls@3/include",
+				);
+				INFOPLIST_FILE = "OPC_player-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = iOPCPlayer;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2024 – 2026 Lucas Abdulwahed. MIT License.";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "iOPCPlayer connects to OPC UA servers, finds servers with Bonjour and joins PubSub multicast groups on your local network.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/Dependencies/open62541/build/bin",
+					"/opt/homebrew/opt/mbedtls@3/lib",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 2.0.1;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lopen62541",
+					"/opt/homebrew/opt/mbedtls@3/lib/libmbedtls.a",
+					"/opt/homebrew/opt/mbedtls@3/lib/libmbedx509.a",
+					"/opt/homebrew/opt/mbedtls@3/lib/libmbedcrypto.a",
+					"/opt/homebrew/opt/mbedtls@3/lib/libeverest.a",
+					"/opt/homebrew/opt/mbedtls@3/lib/libp256m.a",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.LucasAapps.iOPCPlayer;
+				PRODUCT_MODULE_NAME = OPC_player;
+				PRODUCT_NAME = iOPCPlayer;
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/OPC_player/Core/Bridge/OPC_player-Bridging-Header.h";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		6DF226E42EF347500038A97F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "$(SRCROOT)/OPC_player.entitlements.release";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 15;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"USE_OPEN62541=1",
+					"OPCUA_CLIENT_ENABLED=1",
+					"$(inherited)",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/OPC_player/Core/CPP/include",
+					"$(SRCROOT)/Dependencies/open62541/build",
+					"$(SRCROOT)/Dependencies/open62541/include",
+					"/opt/homebrew/opt/mbedtls@3/include",
+				);
+				INFOPLIST_FILE = "OPC_player-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = iOPCPlayer;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2024 – 2026 Lucas Abdulwahed. MIT License.";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "iOPCPlayer connects to OPC UA servers, finds servers with Bonjour and joins PubSub multicast groups on your local network.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/Dependencies/open62541/build/bin",
+					"/opt/homebrew/opt/mbedtls@3/lib",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 2.0.1;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lopen62541",
+					"/opt/homebrew/opt/mbedtls@3/lib/libmbedtls.a",
+					"/opt/homebrew/opt/mbedtls@3/lib/libmbedx509.a",
+					"/opt/homebrew/opt/mbedtls@3/lib/libmbedcrypto.a",
+					"/opt/homebrew/opt/mbedtls@3/lib/libeverest.a",
+					"/opt/homebrew/opt/mbedtls@3/lib/libp256m.a",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.LucasAapps.iOPCPlayer;
+				PRODUCT_MODULE_NAME = OPC_player;
+				PRODUCT_NAME = iOPCPlayer;
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/OPC_player/Core/Bridge/OPC_player-Bridging-Header.h";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6DF226D22EF3474F0038A97F /* Build configuration list for PBXProject "OPC_player" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6DF226E02EF347500038A97F /* Debug */,
+				6DF226E12EF347500038A97F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6DF226E22EF347500038A97F /* Build configuration list for PBXNativeTarget "OPC_player" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6DF226E32EF347500038A97F /* Debug */,
+				6DF226E42EF347500038A97F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F3DC8690690D46992CB32E91 /* Build configuration list for PBXNativeTarget "OPC_playerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				29C212566C2A948301864E42 /* Debug */,
+				2DC8E1E69A5E7ADF6FBBABAC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6DF226CF2EF3474F0038A97F /* Project object */;
+}

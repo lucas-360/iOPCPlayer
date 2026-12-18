@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Keep in sync with the app target's build settings: ENABLE_APP_SANDBOX,
+         ENABLE_OUTGOING_NETWORK_CONNECTIONS, ENABLE_INCOMING_NETWORK_CONNECTIONS
+         and ENABLE_USER_SELECTED_FILES = readwrite. Xcode merges both sources
+         into the signature, so they must not contradict each other. -->
+
+    <!-- App Sandbox -->
+    <key>com.apple.security.app-sandbox</key>
+    <true/>
+
+    <!-- Outgoing network access: OPC UA client connections, discovery and
+         PubSub (UDP multicast) publishing -->
+    <key>com.apple.security.network.client</key>
+    <true/>
+
+    <!-- Incoming network access: the embedded simulation server binds a TCP
+         port so the built-in client can connect to a hosted model, and the
+         PubSub subscriber receives UDP multicast. Required in Debug too;
+         without it the sandbox silently denies the server's bind() and the
+         client sees BadConnectionRejected (0x80AC0000). -->
+    <key>com.apple.security.network.server</key>
+    <true/>
+
+    <!-- Debugging support - allows debugger to attach (DEBUG ONLY) -->
+    <key>com.apple.security.get-task-allow</key>
+    <true/>
+
+    <!-- Security-scoped bookmarks: File ▸ Open Recent and the NodeSet editor
+         reopen files the user picked earlier, also after a relaunch. -->
+    <key>com.apple.security.files.bookmarks.app-scope</key>
+    <true/>
+
+    <!-- File access for NodeSet XML import/export -->
+    <key>com.apple.security.files.user-selected.read-write</key>
+    <true/>
+
+    <!-- iCloud Drive sync is opt-in: enable in Xcode › Signing & Capabilities
+         once you have provisioned the container iCloud.com.LucasAapps.iOPCPlayer.
+         Until then, leave it out so unsigned/locally-signed builds can run. -->
+</dict>
+</plist>

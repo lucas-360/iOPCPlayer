@@ -1,0 +1,15 @@
+diff --git a/src/client/ua_client_connect.c b/src/client/ua_client_connect.c
+--- a/src/client/ua_client_connect.c
++++ b/src/client/ua_client_connect.c
+@@ -2125,8 +2125,10 @@
+     client->channel.connectionId = 0;
+ 
+     client->connectStatus = initSecurityPolicy(client);
+-    if(client->connectStatus != UA_STATUSCODE_GOOD)
++    if(client->connectStatus != UA_STATUSCODE_GOOD) {
++        unlockClient(client);
+         return client->connectStatus;
++    }
+ 
+     UA_EventLoop *el = client->config.eventLoop;
+     if(!el) {

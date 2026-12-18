@@ -1,0 +1,13 @@
+diff --git a/arch/eventloop_posix_udp.c b/arch/eventloop_posix_udp.c
+index 8d111ac..1addaf2 100644
+--- a/arch/eventloop_posix_udp.c
++++ b/arch/eventloop_posix_udp.c
+@@ -532,7 +532,7 @@ setupSendMultiCast(UA_FD fd, struct addrinfo *info, const UA_KeyValueMap *params
+     int result = -1;
+     if(info->ai_family == AF_INET && multiCastType == MULTICASTTYPE_IPV4) {
+         result = setsockopt(fd, IPPROTO_IP, IP_MULTICAST_IF,
+-#ifdef UA_ARCHITECTURE_WIN32
++#if defined(UA_ARCHITECTURE_WIN32) || defined(__APPLE__)
+                             (const char *)&req.ipv4.imr_interface,
+                             sizeof(struct in_addr));
+ #else

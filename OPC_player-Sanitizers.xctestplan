@@ -1,0 +1,48 @@
+{
+  "configurations" : [
+    {
+      "id" : "8E3F1A2B-4C5D-4E6F-8A9B-0C1D2E3F4A51",
+      "name" : "Thread Sanitizer",
+      "options" : {
+        "threadSanitizerEnabled" : true
+      }
+    },
+    {
+      "id" : "C7D2A9E4-1B3F-4A5C-9D8E-2F6A7B8C9D02",
+      "name" : "Address Sanitizer",
+      "options" : {
+        "addressSanitizer" : {
+          "enabled" : true
+        },
+        "undefinedBehaviorSanitizerEnabled" : true
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "codeCoverage" : {
+      "targets" : [
+        {
+          "containerPath" : "container:OPC_player.xcodeproj",
+          "identifier" : "6DF226D62EF3474F0038A97F",
+          "name" : "OPC_player"
+        }
+      ]
+    },
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:OPC_player.xcodeproj",
+      "identifier" : "6DF226D62EF3474F0038A97F",
+      "name" : "OPC_player"
+    }
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:OPC_player.xcodeproj",
+        "identifier" : "FB62472C5890EB39F2F70DA0",
+        "name" : "OPC_playerTests"
+      }
+    }
+  ],
+  "version" : 1
+}
